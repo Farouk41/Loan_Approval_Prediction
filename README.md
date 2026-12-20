@@ -5,7 +5,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Classification%20%26%20Clustering-F7931E?logo=scikitlearn&logoColor=white)
 ![mlxtend](https://img.shields.io/badge/mlxtend-Apriori%20Rules-4B8BBE)
 
-An end-to-end **Data Mining** project applied to loan application records to analyze applicant profiles, predict loan approval status, segment applicants into meaningful financial clusters, and discover high-confidence association rules behind lending decisions.
+An end-to-end project applied to loan application records to analyze applicant profiles, predict loan approval status, segment applicants into meaningful financial clusters, and discover high-confidence association rules behind lending decisions.
 
 ---
 
